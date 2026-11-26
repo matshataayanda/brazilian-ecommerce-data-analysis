@@ -86,7 +86,7 @@ Examines average delivery times, late delivery rates, delivery delays across sta
 
 Analyses review score distributions, customer satisfaction across states and the relationship between delivery performance and customer reviews.
 
-![Sales & Order Performance](powerbi/screenshots/customer_satisfacion.png)
+![Sales & Order Performance](powerbi/screenshots/customer_satisfaction.png)
 
 ## 7. Key Findings
 
