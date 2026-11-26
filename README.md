@@ -68,26 +68,25 @@ The Power BI report consists of four pages, each focusing on a different aspect 
 
 Analyses order activity over time, order distribution across customer states and key order performance indicators.
 
-
+![Sales & Order Performance](PowerBI/screenshots/sales_order_performance.png)
 
 ### 6.2 Customer Analysis
 
 Explores customer distribution across Brazilian states and cities, including the top 10 cities by customer count and average orders per customer.
 
-
+![Sales & Order Performance](PowerBI/screenshots/sales_order_performance.png)
 
 ### 6.3 Delivery Performance
 
 Examines average delivery times, late delivery rates, delivery delays across states and actual versus estimated delivery times.
 
-
+![Sales & Order Performance](PowerBI/screenshots/sales_order_performance.png)
 
 ### 6.4 Customer Satisfaction
 
 Analyses review score distributions, customer satisfaction across states and the relationship between delivery performance and customer reviews.
 
-
-
+![Sales & Order Performance](PowerBI/screenshots/sales_order_performance.png)
 
 ## 7. Key Findings
 
